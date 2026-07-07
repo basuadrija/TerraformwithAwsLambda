@@ -1,1 +1,2 @@
 this is a test file
+There should be a merge conflict for the next run
